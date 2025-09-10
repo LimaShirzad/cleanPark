@@ -1,0 +1,36 @@
+    /* 🌈 Gradient Background */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      font-family: Arial, sans-serif;
+      text-align: center;
+      overflow: hidden;
+    }
+    h1 {
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    #bin {
+      font-size: 60px;
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(255,255,255,0.6);
+      padding: 15px;
+      border-radius: 20px;
+      transition: transform 0.3s;
+    }
+    .trash {
+      position: absolute;
+      cursor: grab;
+      transition: transform 0.2s;
+      user-select: none;
+    }
+    #message, #level {
+      margin-top: 10px;
+      font-weight: bold;
+    }
